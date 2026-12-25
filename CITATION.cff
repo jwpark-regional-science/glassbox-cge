@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Core replication code for: From Black Box to Glass Box: Explaining and Verifying Policy Effects in a Computable General Equilibrium Model of Korea"
+authors:
+  - family-names: Park
+    given-names: Ji-Won
+  - family-names: Kim
+    given-names: Woosung
+version: "1.0"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "From Black Box to Glass Box: Explaining and Verifying Policy Effects in a Computable General Equilibrium Model of Korea"
+  authors:
+    - family-names: Park
+      given-names: Ji-Won
+    - family-names: Kim
+      given-names: Woosung
+  year: 2026
