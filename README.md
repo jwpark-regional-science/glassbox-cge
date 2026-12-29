@@ -55,7 +55,7 @@ Both methods give the same result. Domestic real investment falls by **8.005 tri
 
 ### Citation and use
 
-If you use the model, the computation chain, or the SAM in your research, please cite our paper. See `CITATION.cff` for details.
+If you use the model, the computation chain, or the SAM in your research, please cite our paper. The paper is available on arXiv: https://arxiv.org/abs/2612.42219. See `CITATION.cff` for details.
 
 The MIT License applies only to the code. If you use the SAM, please acknowledge the data sources listed in Section 12 of `GlassBox_CGE.py` and follow each provider's terms of use.
 
@@ -112,7 +112,7 @@ VS Code에서는 패키지를 설치한 Python 환경을 선택하고 Run Python
 
 ### 인용과 이용 조건
 
-모형이나 계산 사슬, SAM을 연구에 이용하시면 저희 논문을 인용해 주십시오. 인용 정보는 `CITATION.cff`에 있습니다.
+모형이나 계산 사슬, SAM을 연구에 이용하시면 저희 논문을 인용해 주십시오. 논문은 arXiv에서 보실 수 있습니다: https://arxiv.org/abs/2612.42219. 인용 정보는 `CITATION.cff`에 있습니다.
 
 MIT 라이선스는 코드에만 적용됩니다. SAM을 이용하실 때에는 `GlassBox_CGE.py`의 12절에 정리한 원자료의 출처를 밝히고 각 제공기관의 이용 조건을 따라 주십시오.
 
