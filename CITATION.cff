@@ -17,3 +17,8 @@ preferred-citation:
     - family-names: Kim
       given-names: Woosung
   year: 2026
+  url: "https://arxiv.org/abs/2612.42219"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.42219"
+      description: "arXiv preprint"
